@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NDA - Create account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="brand-panel">
+        <a class="brand" href="#" aria-label="NDA home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2 21 7v10l-9 4.8L3 17V7l9-4.8Z"/><path d="m3.7 7.4 8.3 4.5 8.3-4.5M12 12v9.2M7.7 4.9l8.6 4.7v4.8l-4.3 2.4-4.3-2.4V9.6l8.6-4.7"/></svg>
+          </span>
+          <span>NDA</span>
+        </a>
+
+        <div class="brand-orb" aria-hidden="true">
+          <svg viewBox="0 0 460 420">
+            <defs>
+              <clipPath id="orbClip"><ellipse cx="230" cy="210" rx="178" ry="112"/></clipPath>
+            </defs>
+            <g fill="none" stroke="#a8c965" stroke-width="2.2" opacity=".78">
+              <ellipse cx="230" cy="210" rx="178" ry="112"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(22 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(44 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(66 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(88 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(110 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(132 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(154 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(176 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(198 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(220 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(242 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(264 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(286 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(308 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(330 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(352 230 210)"/>
+              <ellipse cx="230" cy="210" rx="178" ry="112" transform="rotate(374 230 210)"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="brand-copy">
+          <h1>Build on<br />common ground.</h1>
+          <p>A secure place for connections that matter to building. together.</p>
+        </div>
+      </aside>
+
+      <section class="form-panel">
+        <header class="topbar">
+          <span id="helperText" class="helper-text">Already have an account?</span>
+          <button id="topAction" class="top-action" type="button">Sign in</button>
+        </header>
+
+        <div class="form-wrap">
+          <form id="accountForm" class="auth-form active" novalidate>
+            <div class="eyebrow">NDA 01 CIRCLE</div>
+            <h2>Create your account</h2>
+            <p class="subtitle">Get started with your NDA account.</p>
+
+            <label for="signupEmail">Personal email</label>
+            <input id="signupEmail" name="email" type="email" placeholder="natalia@anymail.com" autocomplete="email" />
+
+            <label for="signupPassword">Password</label>
+            <div class="password-field">
+              <input id="signupPassword" name="password" type="password" minlength="8" placeholder="Create a password" autocomplete="new-password" />
+              <button class="eye-button" type="button" aria-label="Show password" data-target="signupPassword">
+                <svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+
+            <label for="confirmPassword">Confirm password</label>
+            <div class="password-field">
+              <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" />
+              <button class="eye-button" type="button" aria-label="Show password" data-target="confirmPassword">
+                <svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+
+            <label class="check-row">
+              <input type="checkbox" id="newsletter" />
+              <span><i>Yes, I'd like NDA Updates.</i></span>
+            </label>
+
+            <button class="primary-button" type="submit">Create account <span>→</span></button>
+
+            <p class="legal">By creating an account, you agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+          </form>
+
+          <form id="loginForm" class="auth-form" novalidate>
+            <div class="eyebrow">NDA 02 USERS</div>
+            <h2>Welcome back</h2>
+            <p class="subtitle">Sign in to your NDA account.</p>
+
+            <label for="loginEmail">Personal email</label>
+            <input id="loginEmail" name="email" type="email" placeholder="natalia@anymail.com" autocomplete="email" />
+
+            <label for="loginPassword" class="label-row"><span>Password</span><a href="#">Forgot password?</a></label>
+            <div class="password-field">
+              <input id="loginPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" />
+              <button class="eye-button" type="button" aria-label="Show password" data-target="loginPassword">
+                <svg viewBox="0 0 24 24"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </button>
+            </div>
+
+            <button class="primary-button" type="submit">Sign in <span>→</span></button>
+          </form>
+
+          <form id="profileForm" class="auth-form" novalidate>
+            <div class="eyebrow">NDA 03 ABOUT YOU</div>
+            <h2>Personal information</h2>
+            <p class="subtitle">Add your personal details to finish setting up your account.</p>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" placeholder="John" autocomplete="given-name" />
+              </div>
+              <div class="field">
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" placeholder="Morgan" autocomplete="family-name" />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="profileEmail">Personal email</label>
+                <input id="profileEmail" name="email" type="email" placeholder="john@example.com" autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+1 555 000 0000" autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="pdf-section">
+              <div class="pdf-heading">
+                <div>
+                  <strong>NDA document</strong>
+                  <span>Download the agreement or upload your signed copy.</span>
+                </div>
+                <button id="downloadPdfButton" class="pdf-download-button" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"/></svg>
+                  Download PDF
+                </button>
+              </div>
+              <label class="pdf-upload" for="ndaPdfUpload">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7.5 8.5 12 4l4.5 4.5M5 20h14"/></svg>
+                <span>
+                  <strong>Upload signed PDF</strong>
+                  <small id="pdfFileName">Choose a PDF (max 10 MB)</small>
+                </span>
+              </label>
+              <input id="ndaPdfUpload" class="pdf-file-input" type="file" accept=".pdf,application/pdf" />
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="companyName">Company</label>
+                <input id="companyName" name="companyName" placeholder="Company name" autocomplete="organization" />
+              </div>
+              <div class="field">
+                <label for="jobTitle">Job title</label>
+                <input id="jobTitle" name="jobTitle" placeholder="Member role" autocomplete="organization-title" />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="department">Department</label>
+                <select id="department" name="department">
+                  <option value="">Select department</option>
+                  <option>Administration</option>
+                  <option>Engineering</option>
+                  <option>Finance</option>
+                  <option>Human Resources</option>
+                  <option>Legal</option>
+                  <option>Marketing</option>
+                  <option>Operations</option>
+                  <option>Sales</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="memberId">Member ID <span>(optional)</span></label>
+                <input id="memberId" name="memberId" placeholder="NDA-00000" />
+              </div>
+            </div>
+
+            <button class="primary-button" type="submit">Finish setup <span>→</span></button>
+          </form>
+
+          <section id="successView" class="auth-form success-view" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <div class="eyebrow">NDA ACCOUNT</div>
+            <h2 id="successTitle">You're ready.</h2>
+            <p id="successSubtitle" class="subtitle">Your account setup is complete.</p>
+            <div class="account-card">
+              <span>Signed in as</span>
+              <strong id="accountName"></strong>
+              <small id="accountEmail"></small>
+              <small id="accountCompany"></small>
+            </div>
+            <button id="signOutButton" class="primary-button" type="button">Sign out <span>→</span></button>
+          </section>
+        </div>
+
+        <footer>
+          <span>© 2026 NDA</span>
+          <a href="#"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5h5v5h-5z"/></svg> Get support</a>
+        </footer>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
